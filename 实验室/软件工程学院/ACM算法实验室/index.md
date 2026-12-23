@@ -2,7 +2,9 @@
 
 ## 1. 什么是 ACM
 
-**国际大学生程序设计竞赛**（英语：International Collegiate Programming Contest，缩写：ICPC），也称 ACM 竞赛，是一项旨在展示大学生创新能力、团队精神和在压力下编写程序、分析和解决问题能力的年度竞赛。经过 50 多年的发展，国际大学生程序设计竞赛已经发展成为最具影响力的大学生计算机竞赛。
+**国际大学生程序设计竞赛**（英语：International Collegiate Programming Contest，缩写：**ICPC**），是一项旨在展示大学生创新能力、团队精神和在压力下编写程序、分析和解决问题能力的年度竞赛。经过 50 多年的发展，国际大学生程序设计竞赛已经发展成为最具影响力的大学生计算机竞赛。
+
+ACM（Association for Computing Machinery）是这项赛事过去的**主办方**。ACM 自 **1976 年**起参与支持赛事，**1977 年**首届总决赛在 ACM 计算机科学大会期间举行，赛事曾使用 **ACM-ICPC** 的名称。**2018 年 9 月**，赛事更名为 **ICPC**，现由 **ICPC 基金会**支持运作。2018 年赛事公告记载了更名时间，未说明具体原因。参见 [ICPC 官方文件](https://icpc.global/compete/pdf/ICPC-Policies-and-Procedures.pdf#page=4)、[台大 2018 年赛事公告](https://www.cc.ntu.edu.tw/chinese/spotlight/2018/a107032.asp)和 [ICPC 基金会介绍](https://icpc.foundation/)。
 
 ICPC 以团队的形式代表各学校参赛，每队由 3 名队员组成。比赛期间，每队使用 1 台电脑需要在 5 个小时内使用 Java、C、C++、Kotlin 或 Python 中的一种编写程序解决 8 到 13 个问题。比赛中的问题大多数都较为困难，包含了许多需要使用算法解决的具有挑战性的综合问题。因此竞赛中的很多试题都需要选手当场作出分析，而不是套用固定的解题格式，这是竞赛的困难所在，也是它的魅力所在。
 
